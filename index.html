@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+    content="Raj's portfolio — a Full Stack Developer and UI Designer building modern, responsive web experiences.">
+  <meta name="theme-color" content="#0b1020">
+
+  <title>Raj | Full Stack Developer</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    referrerpolicy="no-referrer">
+
+  <!-- Devicon -->
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+  <!-- AOS -->
+  <link rel="stylesheet"
+    href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+  <!-- Website CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+
+  <!-- Decorative animated background -->
+  <div class="clouds" aria-hidden="true">
+    <div class="cloud1"></div>
+    <div class="cloud2"></div>
+    <div class="cloud3"></div>
+    <div class="cloud4"></div>
+  </div>
+
+  <div class="stars" aria-hidden="true">
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+  </div>
+
+  <div class="aurora aurora-one" aria-hidden="true"></div>
+  <div class="aurora aurora-two" aria-hidden="true"></div>
+  <div class="blur1" aria-hidden="true"></div>
+  <div class="blur2" aria-hidden="true"></div>
+
+  <!-- =========================
+       NAVBAR
+  ========================== -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a href="#home" class="logo" aria-label="Raj portfolio home">
+        &lt;/Raj&gt;
+      </a>
+
+      <button class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-controls="nav-links"
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a class="nav-link active" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#certificates">Certificates</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="theme-toggle"
+        id="theme-toggle"
+        type="button"
+        aria-label="Switch to light mode"
+        title="Toggle theme">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+    <section id="home" class="hero section-anchor">
+      <div class="hero-left" data-aos="fade-right">
+        <p class="small-title">
+          <span class="status-dot"></span>
+          AVAILABLE FOR OPPORTUNITIES
+        </p>
+
+        <h1>
+          Hi, I'm <span>Raj</span>
+        </h1>
+
+        <h2>
+          I am a <span class="typing" aria-label="Frontend Developer, UI Designer and Full Stack Learner"></span>
+        </h2>
+
+        <p class="hero-desc">
+          Passionate IT student and developer creating modern,
+          accessible and futuristic web experiences.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn magnetic-btn">
+            <i class="fa-solid fa-code"></i>
+            View My Work
+          </a>
+
+          <a href="assets/resume/RAJPALANKAR_CV.pdf" class="btn btn-outline magnetic-btn" download>
+            <i class="fa-solid fa-download"></i>
+            Download Resume
+          </a>
+
+          <a href="#contact" class="btn btn-ghost magnetic-btn">
+            <i class="fa-solid fa-paper-plane"></i>
+            Contact Me
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-right" data-aos="fade-left">
+        <div class="hero-image-wrapper">
+          <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+          <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+
+          <img src="assets/images/backgrounds/hero-image.png"
+            alt="Illustration representing Raj as a full stack developer"
+            class="hero-image">
+
+          <div class="floating-badge badge-code" aria-hidden="true">
+            <i class="fa-solid fa-code"></i>
+          </div>
+
+          <div class="floating-badge badge-design" aria-hidden="true">
+            <i class="fa-solid fa-palette"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         ABOUT SECTION
+    ========================== -->
+    <section id="about" class="about section-anchor">
+      <div class="about-image" data-aos="zoom-in">
+        <div class="profile-image-frame">
+          <img src="assets/images/profile/profile.jpg"
+            alt="Raj, Full Stack Developer">
+        </div>
+      </div>
+
+      <div class="about-content" data-aos="fade-left">
+        <p class="section-kicker">GET TO KNOW ME</p>
+        <h2>About Me</h2>
+
+        <p>
+          I am a passionate Full Stack Developer and IT student focused on
+          building modern, responsive and futuristic web applications. I enjoy
+          creating clean UI designs, smooth animations and interactive user
+          experiences.
+        </p>
+
+        <p>
+          I continuously learn new technologies and strengthen my development
+          skills by building practical, real-world projects.
+        </p>
+
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <i class="fa-solid fa-laptop-code"></i>
+            <span>Clean Development</span>
+          </div>
+
+          <div class="highlight-item">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            <span>Creative UI Design</span>
+          </div>
+
+          <div class="highlight-item">
+            <i class="fa-solid fa-rocket"></i>
+            <span>Always Learning</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         SKILLS SECTION
+    ========================== -->
+    <section id="skills" class="skills section-anchor">
+      <div class="section-heading" data-aos="fade-up">
+        <p class="section-kicker">MY TOOLKIT</p>
+        <h2 class="section-title">Skills</h2>
+        <p class="section-subtitle">
+          Technologies I use to create reliable and engaging digital experiences.
+        </p>
+      </div>
+
+      <!-- Rendered from js/data.js -->
+      <div class="skills-container" aria-label="Technical skills"></div>
+    </section>
+
+    <!-- =========================
+         PROJECTS SECTION
+    ========================== -->
+    <section id="projects" class="projects section-anchor">
+      <div class="section-heading" data-aos="fade-up">
+        <p class="section-kicker">FEATURED WORK</p>
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">
+          A selection of projects built while learning and solving real problems.
+        </p>
+      </div>
+
+      <!-- Rendered from js/projects.js -->
+      <div class="projects-container"></div>
+    </section>
+
+    <!-- =========================
+         CERTIFICATES SECTION
+    ========================== -->
+    <section id="certificates" class="certificates section-anchor">
+      <div class="section-heading" data-aos="fade-up">
+        <p class="section-kicker">CONTINUOUS LEARNING</p>
+        <h2 class="section-title">Certificates</h2>
+        <p class="section-subtitle">
+          Certifications and learning milestones from my development journey.
+        </p>
+      </div>
+
+      <div class="certificate-slider-wrapper" data-aos="zoom-in">
+        <button class="slider-btn slider-prev"
+          type="button"
+          aria-label="Show previous certificates">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <!-- Rendered from js/data.js -->
+        <div class="certificate-slider" aria-label="Certificates"></div>
+
+        <button class="slider-btn slider-next"
+          type="button"
+          aria-label="Show next certificates">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- =========================
+         CONTACT SECTION
+    ========================== -->
+    <section id="contact" class="contact section-anchor">
+      <div class="section-heading" data-aos="fade-up">
+        <p class="section-kicker">LET'S CONNECT</p>
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-subtitle">
+          Have a project, opportunity or idea? I would love to hear from you.
+        </p>
+      </div>
+
+      <div class="contact-container">
+        <div class="contact-left" data-aos="fade-right">
+          <h3>Let's build something great.</h3>
+          <p>
+            Feel free to contact me for collaborations, freelance work or
+            professional opportunities.
+          </p>
+
+          <div class="contact-details">
+            <a href="mailto:rajpalankar7@gmail.com" class="contact-detail">
+              <span class="contact-detail-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </span>
+              <span>
+                <small>Email</small>
+                rajpalankar7@gmail.com
+              </span>
+            </a>
+
+            <a href="tel:+918591298295" class="contact-detail">
+              <span class="contact-detail-icon">
+                <i class="fa-solid fa-phone"></i>
+              </span>
+              <span>
+                <small>Phone</small>
+                +91 85912 98295
+              </span>
+            </a>
+
+            <div class="contact-detail">
+              <span class="contact-detail-icon">
+                <i class="fa-solid fa-location-dot"></i>
+              </span>
+              <span>
+                <small>Location</small>
+                Maharashtra, India
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-right" data-aos="fade-left">
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input id="name"
+                  type="text"
+                  name="name"
+                  placeholder="Enter your name"
+                  autocomplete="name"
+                  required>
+                <small class="field-error" id="name-error"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Your Email</label>
+                <input id="email"
+                  type="email"
+                  name="email"
+                  placeholder="Enter your email"
+                  autocomplete="email"
+                  required>
+                <small class="field-error" id="email-error"></small>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input id="subject"
+                type="text"
+                name="subject"
+                placeholder="What would you like to discuss?"
+                required>
+              <small class="field-error" id="subject-error"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message"
+                name="message"
+                placeholder="Write your message here..."
+                rows="6"
+                required></textarea>
+              <small class="field-error" id="message-error"></small>
+            </div>
+
+            <button id="contact-submit" type="submit" class="btn magnetic-btn">
+              <span class="btn-text">
+                <i class="fa-solid fa-paper-plane"></i>
+                Send Message
+              </span>
+
+              <span class="btn-loader" aria-hidden="true">
+                <i class="fa-solid fa-spinner fa-spin"></i>
+                Sending...
+              </span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+  <footer class="footer">
+    <div class="footer-content">
+      <a href="#home" class="footer-logo">&lt;/Raj&gt;</a>
+
+      <div class="footer-socials" aria-label="Footer social links">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/raj-palankar-770709421/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+
+        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="https://web.whatsapp.com/" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+        <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+      </div>
+
+      <p>
+        &copy; <span id="current-year">2026</span> Raj Portfolio. All Rights Reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Back To Top Button -->
+  <a href="#home" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
+  <!-- Contact Success / Error Popup -->
+  <div class="toast-container" aria-live="polite" aria-atomic="true">
+    <div class="toast" id="contact-toast" role="alert">
+      <div class="toast-icon"></div>
+
+      <div class="toast-content">
+        <h4 class="toast-title"></h4>
+        <p class="toast-message"></p>
+      </div>
+
+      <button class="toast-close" type="button" aria-label="Close notification">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Third-party JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <!-- Website JavaScript -->
+  <script src="js/data.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/typing.js"></script>
+  <script src="js/darkmode.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/animations.js"></script>
+
+  <script>
+    AOS.init({
+      duration: 900,
+      once: true,
+      offset: 80,
+      easing: "ease-out-cubic"
+    });
+  </script>
+</body>
+
+</html>

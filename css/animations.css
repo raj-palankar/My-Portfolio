@@ -1,0 +1,303 @@
+/* =========================
+   EXTRA UI ANIMATIONS
+========================= */
+
+/* Smooth page entrance */
+body {
+  animation: pageReveal 0.7s ease both;
+}
+
+@keyframes pageReveal {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* Section title gradient shimmer */
+.section-title {
+  background: linear-gradient(
+    100deg,
+    var(--text-primary) 10%,
+    var(--cyan) 45%,
+    var(--purple) 60%,
+    var(--text-primary) 90%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: titleShimmer 7s linear infinite;
+}
+
+@keyframes titleShimmer {
+  to {
+    background-position: 220% center;
+  }
+}
+
+/* Glow pulse behind section headings */
+.section-heading {
+  position: relative;
+}
+
+.section-heading::before {
+  content: "";
+  width: 160px;
+  height: 38px;
+  position: absolute;
+  top: 30px;
+  left: 50%;
+  z-index: -1;
+  background: rgba(34, 211, 238, 0.14);
+  border-radius: 50%;
+  filter: blur(20px);
+  transform: translateX(-50%);
+  animation: headingGlow 3.5s ease-in-out infinite alternate;
+}
+
+@keyframes headingGlow {
+  from {
+    opacity: 0.35;
+    transform: translateX(-50%) scale(0.85);
+  }
+
+  to {
+    opacity: 0.85;
+    transform: translateX(-50%) scale(1.12);
+  }
+}
+
+/* Magnetic button support */
+.magnetic-btn {
+  will-change: transform;
+}
+
+/* Ripple created by js/script.js */
+.ripple {
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.55);
+  pointer-events: none;
+  transform: translate(-50%, -50%) scale(0);
+  animation: buttonRipple 0.65s ease-out forwards;
+}
+
+@keyframes buttonRipple {
+  to {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(22);
+  }
+}
+
+/* Card hover sheen */
+.skill-card,
+.project-card,
+.certificate-card {
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.skill-card::before,
+.project-card::before,
+.certificate-card::before {
+  content: "";
+  width: 46%;
+  height: 190%;
+  position: absolute;
+  top: -45%;
+  left: -75%;
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.08),
+    transparent
+  );
+  transform: rotate(24deg);
+  transition: left 0.7s ease;
+}
+
+.skill-card:hover::before,
+.project-card:hover::before,
+.certificate-card:hover::before {
+  left: 135%;
+}
+
+/* Animated gradient card edge */
+.skill-card::after,
+.project-card::after,
+.certificate-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  border-radius: inherit;
+  background: linear-gradient(
+    115deg,
+    transparent 30%,
+    rgba(34, 211, 238, 0.35),
+    rgba(168, 85, 247, 0.3),
+    transparent 70%
+  );
+  background-size: 250% 250%;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.skill-card:hover::after,
+.project-card:hover::after,
+.certificate-card:hover::after {
+  opacity: 1;
+  animation: borderFlow 3s linear infinite;
+}
+
+@keyframes borderFlow {
+  from {
+    background-position: 0% 50%;
+  }
+
+  to {
+    background-position: 200% 50%;
+  }
+}
+
+/* Skill icon continuous subtle float */
+.skill-card:nth-child(odd) .skill-icon {
+  animation: skillIconFloat 3.2s ease-in-out infinite;
+}
+
+.skill-card:nth-child(even) .skill-icon {
+  animation: skillIconFloat 3.2s ease-in-out infinite 0.8s;
+}
+
+@keyframes skillIconFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.skill-card:hover .skill-icon {
+  animation-play-state: paused;
+}
+
+/* Contact card animated border glow */
+.contact-left,
+.contact-right {
+  position: relative;
+}
+
+.contact-left:hover,
+.contact-right:hover {
+  border-color: rgba(34, 211, 238, 0.3);
+}
+
+/* Contact input label color change */
+.form-group:focus-within label {
+  color: var(--cyan);
+}
+
+/* Active navigation indicator pulse */
+.nav-links a.active::after {
+  animation: activeNavPulse 2s ease-in-out infinite;
+}
+
+@keyframes activeNavPulse {
+  0%,
+  100% {
+    opacity: 0.65;
+    box-shadow: 0 0 0 rgba(34, 211, 238, 0);
+  }
+
+  50% {
+    opacity: 1;
+    box-shadow: 0 0 10px rgba(34, 211, 238, 0.85);
+  }
+}
+
+/* =========================
+   FOOTER BRAND ICON COLORS
+========================= */
+
+.footer-socials a {
+  color: #ffffff;
+  border-color: transparent;
+}
+
+.footer-socials a[aria-label="GitHub"] {
+  background: #181717;
+}
+
+.footer-socials a[aria-label="LinkedIn"] {
+  background: #0a66c2;
+}
+
+.footer-socials a[aria-label="Instagram"] {
+  background: linear-gradient(
+    45deg,
+    #feda75,
+    #fa7e1e,
+    #d62976,
+    #962fbf,
+    #4f5bd5
+  );
+}
+
+.footer-socials a[aria-label="WhatsApp"] {
+  background: #25d366;
+}
+
+.footer-socials a[aria-label="Facebook"] {
+  background: #1877f2;
+}
+
+/* Back to top attention animation */
+.back-to-top.show {
+  animation: backToTopReveal 0.4s ease both, backToTopFloat 2.4s ease-in-out 0.4s infinite;
+}
+
+@keyframes backToTopReveal {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.8);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes backToTopFloat {
+  0%,
+  100% {
+    margin-bottom: 0;
+  }
+
+  50% {
+    margin-bottom: 7px;
+  }
+}
+
+/* Disable decorative animations for reduced-motion users */
+@media (prefers-reduced-motion: reduce) {
+  body,
+  .section-title,
+  .section-heading::before,
+  .skill-card:nth-child(odd) .skill-icon,
+  .skill-card:nth-child(even) .skill-icon,
+  .social-icons a:nth-child(n),
+  .back-to-top.show {
+    animation: none !important;
+  }
+}
